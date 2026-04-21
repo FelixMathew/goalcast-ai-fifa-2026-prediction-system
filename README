@@ -1,0 +1,130 @@
+# ⚽ GoalCast AI: FIFA 2026 Match Prediction & Analytics System
+
+An AI-powered football analytics platform that predicts match outcomes for the FIFA World Cup 2026 using machine learning, historical match data, and player performance metrics.
+
+---
+
+## 🚀 Features
+
+* 🔮 Match outcome prediction (Win / Draw / Loss)
+* 📊 Probability score visualization
+* ⚽ Team comparison and performance insights
+* 📈 Data visualization (trends, stats, patterns)
+* 🔐 User authentication (Login/Register with JWT)
+* 🗄️ SQL database for storing users and prediction history
+* 🌐 Interactive web interface
+
+---
+
+## 🧠 Tech Stack
+
+### Frontend
+
+* React.js
+* Tailwind CSS
+
+### Backend
+
+* Python (FastAPI)
+* REST APIs
+
+### Machine Learning
+
+* Scikit-learn
+* Pandas, NumPy
+
+### Database
+
+* MySQL / PostgreSQL
+
+---
+
+## 📂 Dataset
+
+* International football match results dataset
+* Player performance dataset (Transfermarkt-based)
+
+Datasets are downloaded using KaggleHub and processed for training.
+
+---
+
+## ⚙️ System Workflow
+
+1. Data Collection (KaggleHub)
+2. Data Preprocessing (Cleaning, Encoding, Scaling)
+3. Feature Engineering (Team form, player ratings, head-to-head)
+4. Model Training (Logistic Regression, Random Forest)
+5. Prediction Generation
+6. Result Visualization via Web Interface
+
+---
+
+## 🔐 Authentication
+
+* Secure login and registration system
+* Passwords hashed using bcrypt
+* JWT-based authentication for protected routes
+
+---
+
+## 📊 Model Performance
+
+* Algorithms used:
+
+  * Logistic Regression
+  * Random Forest
+* Evaluation Metrics:
+
+  * Accuracy
+  * Precision
+  * Recall
+  * F1-Score
+
+---
+
+## 🖥️ How to Run
+
+```bash
+# Clone repository
+git clone https://github.com/your-username/goalcast-ai-fifa-2026-prediction-system.git
+
+# Navigate to project
+cd goalcast-ai-fifa-2026-prediction-system
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run backend
+uvicorn app.main:app --reload
+```
+
+---
+
+## 🌍 Use Case
+
+* Predict FIFA 2026 match outcomes
+* Analyze team performance
+* Explore football data insights
+
+---
+
+## 🔮 Future Improvements
+
+* Live match prediction using real-time data
+* Deep learning models (LSTM, Neural Networks)
+* Player injury and fitness analysis
+* Mobile app integration
+
+---
+
+## 👨‍💻 Author
+
+Felix Mathew
+
+---
+
+## ⭐ Acknowledgements
+
+* Kaggle datasets
+* Open-source ML libraries
+* Football analytics community
